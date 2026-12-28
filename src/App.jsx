@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-
+import Chatbot from "./Chatbot";
 import Hospitals from "./Hospitals";
 import Patient from "./Patient";
 import Doctors from "./Doctors";
@@ -223,6 +223,7 @@ function App() {
         <p>© 2026 RuralCare. All rights reserved.</p>
       </footer>
 
+      <Chatbot />
     </div>
   );
 }
